@@ -1,0 +1,22 @@
+{
+  "tyt-biyoloji": {
+    "support": "https://github.com/berkingurcan/nov-files/blob/main/tyt-biyoloji/destek.md",
+    "privacy": "https://github.com/berkingurcan/nov-files/blob/main/tyt-biyoloji/gizlilik.md",
+    "terms": "https://github.com/berkingurcan/nov-files/blob/main/tyt-biyoloji/kosullar.md"
+  },
+  "tyt-ayt-cografya": {
+    "support": "https://github.com/berkingurcan/nov-files/blob/main/tyt-ayt-cografya/destek.md",
+    "privacy": "https://github.com/berkingurcan/nov-files/blob/main/tyt-ayt-cografya/gizlilik.md",
+    "terms": "https://github.com/berkingurcan/nov-files/blob/main/tyt-ayt-cografya/kosullar.md"
+  },
+  "tyt-ayt-tarih": {
+    "support": "https://github.com/berkingurcan/nov-files/blob/main/tyt-ayt-tarih/destek.md",
+    "privacy": "https://github.com/berkingurcan/nov-files/blob/main/tyt-ayt-tarih/gizlilik.md",
+    "terms": "https://github.com/berkingurcan/nov-files/blob/main/tyt-ayt-tarih/kosullar.md"
+  },
+  "ayt-edebiyat": {
+    "support": "https://github.com/berkingurcan/nov-files/blob/main/ayt-edebiyat/destek.md",
+    "privacy": "https://github.com/berkingurcan/nov-files/blob/main/ayt-edebiyat/gizlilik.md",
+    "terms": "https://github.com/berkingurcan/nov-files/blob/main/ayt-edebiyat/kosullar.md"
+  }
+}
