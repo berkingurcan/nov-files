@@ -18,5 +18,10 @@
     "support": "https://github.com/berkingurcan/nov-files/blob/main/ayt-edebiyat/destek.md",
     "privacy": "https://github.com/berkingurcan/nov-files/blob/main/ayt-edebiyat/gizlilik.md",
     "terms": "https://github.com/berkingurcan/nov-files/blob/main/ayt-edebiyat/kosullar.md"
+  },
+  "tessera": {
+    "support": "https://github.com/berkingurcan/nov-files/blob/main/tessera/destek.md",
+    "privacy": "https://github.com/berkingurcan/nov-files/blob/main/tessera/gizlilik.md",
+    "terms": "https://github.com/berkingurcan/nov-files/blob/main/tessera/kosullar.md"
   }
 }

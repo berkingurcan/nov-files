@@ -10,6 +10,7 @@ Her uygulamanın destek, gizlilik politikası ve kullanım koşulları ayrı dos
 | TYT AYT Coğrafya: NOV | [Destek](tyt-ayt-cografya/destek.md) | [Gizlilik](tyt-ayt-cografya/gizlilik.md) | [Koşullar](tyt-ayt-cografya/kosullar.md) |
 | TYT AYT Tarih: NOV | [Destek](tyt-ayt-tarih/destek.md) | [Gizlilik](tyt-ayt-tarih/gizlilik.md) | [Koşullar](tyt-ayt-tarih/kosullar.md) |
 | AYT Edebiyat: NOV | [Destek](ayt-edebiyat/destek.md) | [Gizlilik](ayt-edebiyat/gizlilik.md) | [Koşullar](ayt-edebiyat/kosullar.md) |
+| Tessera | [Destek](tessera/destek.md) | [Gizlilik](tessera/gizlilik.md) | [Koşullar](tessera/kosullar.md) |
 
 Kişisel veri/silme taleplerini e-posta ile ilet; herkese açık Issue veya yorum kullanma.
 
